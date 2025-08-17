@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores Padrão do Tema -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta de Cores da Pizzaria -->
+    <color name="pizzaria_red">#C62828</color> <!-- Vermelho forte para botões principais -->
+    <color name="pizzaria_gold">#FFAB00</color> <!-- Dourado para destaques -->
+    <color name="pizzaria_black">#212121</color> <!-- Preto suave para textos -->
+    <color name="pizzaria_silver">#CFD8DC</color> <!-- Prata/Cinza claro para fundos de campos -->
+    <color name="pizzaria_background">#FAFAFA</color> <!-- Um branco levemente acinzentado para o fundo geral -->
+    <color name="pizzaria_text_secondary">#757575</color> <!-- Cinza para textos secundários -->
+</resources>

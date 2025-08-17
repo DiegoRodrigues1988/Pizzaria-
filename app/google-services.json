@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "225903817229",
+    "project_id": "pizzaria-715b6",
+    "storage_bucket": "pizzaria-715b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225903817229:android:89cf00f1bfd91dfeb69b44",
+        "android_client_info": {
+          "package_name": "com.diego.example.pizzaria_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSuzkOZEte_HGMvDf7VTdo-ol0MDScNEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
