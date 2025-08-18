@@ -1,6 +1,141 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/pizzaria_black"
+    android:padding="16dp"
+    tools:context=".ContabilActivity">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView
+        android:id="@+id/textViewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Controle Financeiro"
+        android:textColor="@color/pizzaria_gold"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/editTextDescricao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewTitle"
+        android:hint="Descrição (Ex: Venda Pizza G)"
+        android:inputType="textNoSuggestions"
+        android:textColor="@color/white"
+        android:textColorHint="@color/pizzaria_silver"
+        android:background="@drawable/edit_text_background_dark"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:textCursorDrawable="@null"/>
+
+    <EditText
+        android:id="@+id/editTextValor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/editTextDescricao"
+        android:inputType="phone"
+        android:hint="Valor (Ex: 7,50)"
+        android:textColor="@color/white"
+        android:textColorHint="@color/pizzaria_silver"
+        android:background="@drawable/edit_text_background_dark"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:textCursorDrawable="@null"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchTipo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/editTextValor"
+        android:text="Despesa / Venda"
+        android:textColor="@color/white"
+        android:checked="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/buttonAdicionar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/switchTipo"
+        android:text="Adicionar Transação"
+        android:backgroundTint="@color/pizzaria_red"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:id="@+id/textViewSaldoLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buttonAdicionar"
+        android:text="Saldo Total:"
+        android:textColor="@color/pizzaria_silver"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/textViewSaldoValor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@id/textViewSaldoLabel"
+        android:layout_alignParentEnd="true"
+        android:text="R$ 0,00"
+        android:textColor="@color/pizzaria_gold"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewTransacoes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/textViewSaldoLabel"
+        android:layout_above="@id/navigation_bar"
+        android:layout_marginTop="16dp"/>
+
+    <LinearLayout
+        android:id="@+id/navigation_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:background="#1C1C1C"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/nav_contabil"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Contábil"
+            android:textColor="@color/pizzaria_gold"
+            android:gravity="center"
+            android:drawableTop="@android:drawable/ic_menu_sort_by_size"/>
+
+        <TextView
+            android:id="@+id/nav_agenda"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Agenda"
+            android:textColor="@color/pizzaria_silver"
+            android:gravity="center"
+            android:drawableTop="@android:drawable/ic_menu_my_calendar"/>
+
+        <TextView
+            android:id="@+id/nav_sair"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sair"
+            android:textColor="@color/pizzaria_silver"
+            android:gravity="center"
+            android:drawableTop="@android:drawable/ic_menu_revert"/>
+    </LinearLayout>
+
+</RelativeLayout>

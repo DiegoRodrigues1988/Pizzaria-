@@ -1,6 +1,5 @@
 plugins {
     alias(libs.plugins.android.application)
-    // ADICIONE ESTA LINHA: Plugin do Google Services
     id("com.google.gms.google-services")
 }
 
@@ -43,10 +42,8 @@ dependencies {
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
 
-    // ADICIONE ESTAS LINHAS: Dependências do Firebase
-    // O 'BOM' gerencia as versões de todas as bibliotecas Firebase para que sejam compatíveis
+    // Dependencias do Firebase
     implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
-
-    // Dependência para o Firebase Authentication
     implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-firestore") // Banco de dados
 }

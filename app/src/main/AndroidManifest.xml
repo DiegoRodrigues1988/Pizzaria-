@@ -12,7 +12,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Pizzaria_app">
 
-        <!-- A LoginActivity agora é a tela de início do app -->
         <activity
             android:name=".LoginActivity"
             android:exported="true">
@@ -22,16 +21,19 @@
             </intent-filter>
         </activity>
 
-        <!-- As outras activities não são de início, por isso 'exported' é 'false' -->
         <activity
             android:name=".MainActivity"
             android:exported="false" />
+
         <activity
             android:name=".ContabilActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+
         <activity
             android:name=".AgendaActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
 
     </application>
 

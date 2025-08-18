@@ -1,4 +1,4 @@
-package com.diego.example.pizzaria_app; // Certifique-se que este é o seu pacote
+package com.diego.example.pizzaria_app;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -13,7 +13,6 @@ import com.google.firebase.auth.FirebaseUser;
 
 public class MainActivity extends AppCompatActivity {
 
-    // Declaração dos componentes
     private FirebaseAuth mAuth;
     private Button buttonLogout, buttonContabil, buttonAgenda;
     private TextView textViewUserEmail;
@@ -24,40 +23,33 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // Inicializa o Firebase Auth
         mAuth = FirebaseAuth.getInstance();
 
-        // Conecta os componentes da UI com o código
         buttonLogout = findViewById(R.id.buttonLogout);
         buttonContabil = findViewById(R.id.buttonContabil);
         buttonAgenda = findViewById(R.id.buttonAgenda);
         textViewUserEmail = findViewById(R.id.textViewUserEmail);
 
-        // Pega o usuário atualmente logado
         user = mAuth.getCurrentUser();
 
-        // Se não houver usuário logado, volta para a tela de login
         if (user == null) {
             Intent intent = new Intent(getApplicationContext(), LoginActivity.class);
             startActivity(intent);
             finish();
         } else {
-            // Se houver, mostra o e-mail dele na tela
             textViewUserEmail.setText(user.getEmail());
         }
 
-        // Configura o clique do botão Sair
         buttonLogout.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                mAuth.signOut(); // Desloga o usuário
+                mAuth.signOut();
                 Intent intent = new Intent(getApplicationContext(), LoginActivity.class);
                 startActivity(intent);
                 finish();
             }
         });
 
-        // Configura o clique do botão Contabilidade
         buttonContabil.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -66,7 +58,6 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
-        // Configura o clique do botão Agenda
         buttonAgenda.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {

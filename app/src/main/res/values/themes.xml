@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.Pizzaria_app" parent="Theme.Material3.DayNight.NoActionBar">
@@ -6,4 +7,26 @@
     </style>
 
     <style name="Theme.Pizzaria_app" parent="Base.Theme.Pizzaria_app" />
+
+    <!-- Estilo para o Calendário -->
+    <style name="CustomCalendar" parent="Theme.AppCompat">
+        <item name="colorAccent">@color/pizzaria_red</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/pizzaria_silver</item>
+    </style>
+
+    <!-- Estilo para o Alerta (Dialog) corrigido para evitar o flash branco -->
+    <style name="AlertDialogCustom" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">@color/pizzaria_black</item>
+        <item name="android:textColor">@color/pizzaria_silver</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="colorAccent">@color/pizzaria_gold</item>
+    </style>
+
+    <!-- Estilo para o EditText dentro do Alerta -->
+    <style name="AlertDialogEditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/pizzaria_silver</item>
+    </style>
+
 </resources>

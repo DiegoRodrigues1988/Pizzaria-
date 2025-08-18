@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@drawable/edit_text_background_dark"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/textViewDescricaoAgendamento"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Descrição do Agendamento"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@id/imageViewDeleteAgenda"/>
+
+    <ImageView
+        android:id="@+id/imageViewDeleteAgenda"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@android:drawable/ic_menu_delete"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:contentDescription="Excluir Agendamento"
+        app:tint="@color/pizzaria_silver" />
+
+</RelativeLayout>
