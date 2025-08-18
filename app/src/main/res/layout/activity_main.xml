@@ -59,6 +59,8 @@
             android:backgroundTint="@color/pizzaria_red"
             android:textSize="18sp"/>
 
+        <!-- O botão Cardápio foi removido daqui -->
+
     </LinearLayout>
 
     <Button

@@ -35,6 +35,11 @@
             android:exported="false"
             android:windowSoftInputMode="adjustPan" />
 
+        <!-- LINHA ADICIONADA PARA CORRIGIR O ERRO -->
+        <activity
+            android:name=".CardapioActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

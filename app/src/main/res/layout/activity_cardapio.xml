@@ -1,17 +1,144 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/pizzaria_silver"
-    android:gravity="center"
-    android:padding="16dp">
+    android:background="@color/pizzaria_black"
+    tools:context=".CardapioActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Teste da Tela de Cardápio"
-        android:textColor="@color/pizzaria_black"
-        android:textSize="28sp"
-        android:textAlignment="center"/>
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_cardapio"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/pizzaria_black"
+        app:title="Cardápio"
+        app:titleTextColor="@color/pizzaria_gold"
+        app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/toolbar_cardapio">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Seção de Comidas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Comidas"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/pizzaria_gold"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/edit_text_background_dark"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/editTextComida"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nome da comida"
+                    android:textColorHint="@color/pizzaria_silver"
+                    android:textColor="@android:color/white"
+                    android:background="@android:color/transparent"
+                    android:inputType="textCapWords"/>
+
+                <EditText
+                    android:id="@+id/editTextPrecoComida"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Preço (ex: 10,50)"
+                    android:textColorHint="@color/pizzaria_silver"
+                    android:textColor="@android:color/white"
+                    android:background="@android:color/transparent"
+                    android:layout_marginTop="8dp"
+                    android:inputType="phone"/> <!-- ALTERADO AQUI -->
+
+                <Button
+                    android:id="@+id/buttonAddComida"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Adicionar Comida"
+                    android:backgroundTint="@color/pizzaria_red"
+                    app:cornerRadius="8dp"
+                    android:layout_marginTop="12dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutComidas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+            <!-- Seção de Bebidas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bebidas"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/pizzaria_gold"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/edit_text_background_dark"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/editTextBebida"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nome da bebida"
+                    android:textColorHint="@color/pizzaria_silver"
+                    android:textColor="@android:color/white"
+                    android:background="@android:color/transparent"
+                    android:inputType="textCapWords"/>
+
+                <EditText
+                    android:id="@+id/editTextPrecoBebida"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Preço (ex: 4,00)"
+                    android:textColorHint="@color/pizzaria_silver"
+                    android:textColor="@android:color/white"
+                    android:background="@android:color/transparent"
+                    android:layout_marginTop="8dp"
+                    android:inputType="phone"/> <!-- ALTERADO AQUI -->
+
+                <Button
+                    android:id="@+id/buttonAddBebida"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Adicionar Bebida"
+                    android:backgroundTint="@color/pizzaria_red"
+                    app:cornerRadius="8dp"
+                    android:layout_marginTop="12dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutBebidas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </LinearLayout>
+    </ScrollView>
 
 </RelativeLayout>

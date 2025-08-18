@@ -25,6 +25,7 @@ public class MainActivity extends AppCompatActivity {
 
         mAuth = FirebaseAuth.getInstance();
 
+        // Encontrando os botões no layout
         buttonLogout = findViewById(R.id.buttonLogout);
         buttonContabil = findViewById(R.id.buttonContabil);
         buttonAgenda = findViewById(R.id.buttonAgenda);
@@ -32,6 +33,7 @@ public class MainActivity extends AppCompatActivity {
 
         user = mAuth.getCurrentUser();
 
+        // Lógica para verificar se o usuário está logado
         if (user == null) {
             Intent intent = new Intent(getApplicationContext(), LoginActivity.class);
             startActivity(intent);
@@ -40,6 +42,7 @@ public class MainActivity extends AppCompatActivity {
             textViewUserEmail.setText(user.getEmail());
         }
 
+        // Listener para o botão de Logout
         buttonLogout.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -50,6 +53,7 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
+        // Listener para o botão de Contabilidade
         buttonContabil.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -58,6 +62,7 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
+        // Listener para o botão de Agenda
         buttonAgenda.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
